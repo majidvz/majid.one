@@ -22,10 +22,10 @@ export function Expertise() {
         <div className="mb-12 md:mb-16">
           <p className="eyebrow mb-3">Expertise</p>
           <h2 id="expertise-heading" className="sr-only">
-            What I bring
+            How I add value
           </h2>
           <SplitHeadline
-            text="What I bring"
+            text="How I add value"
             as="p"
             className="display text-[clamp(2.4rem,6vw,4.5rem)]"
             scrub
@@ -33,7 +33,11 @@ export function Expertise() {
         </div>
 
         <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
-          <ul className="flex flex-col gap-2" role="tablist" aria-label="Expertise areas">
+          <ul
+            className="flex flex-col gap-2"
+            role="tablist"
+            aria-label="Expertise areas"
+          >
             {expertise.map((item, index) => (
               <li key={item.title}>
                 <button
@@ -42,7 +46,9 @@ export function Expertise() {
                   aria-selected={active === index}
                   className={clsx(
                     "group flex w-full items-baseline justify-between border-b border-[color:var(--line)] py-5 text-left transition-colors",
-                    active === index ? "text-accent" : "text-ink hover:text-accent",
+                    active === index
+                      ? "text-accent"
+                      : "text-ink hover:text-accent",
                   )}
                   onClick={() => setActive(index)}
                   onMouseEnter={() => {
@@ -50,7 +56,9 @@ export function Expertise() {
                     setActive(index);
                   }}
                 >
-                  <span className="display text-2xl md:text-3xl">{item.title}</span>
+                  <span className="display text-2xl md:text-3xl">
+                    {item.title}
+                  </span>
                   <span className="eyebrow">0{index + 1}</span>
                 </button>
               </li>
@@ -75,7 +83,8 @@ function ExpertisePanel({ index }: { index: number }) {
       className="rounded-[1.75rem] border border-[color:var(--line)] bg-bg p-8 md:p-10"
       onMouseMove={(e) => {
         const el = e.currentTarget;
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+          return;
         const rect = el.getBoundingClientRect();
         const px = (e.clientX - rect.left) / rect.width - 0.5;
         const py = (e.clientY - rect.top) / rect.height - 0.5;
@@ -97,7 +106,9 @@ function ExpertisePanel({ index }: { index: number }) {
       }}
     >
       <h3 className="display mb-4 text-3xl">{item.title}</h3>
-      <p className="mb-8 max-w-xl text-lg leading-relaxed text-ink-soft">{item.body}</p>
+      <p className="mb-8 max-w-xl text-lg leading-relaxed text-ink-soft">
+        {item.body}
+      </p>
       <ul className="flex flex-wrap gap-2">
         {item.skills.map((skill) => (
           <li

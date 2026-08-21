@@ -16,10 +16,10 @@ export function Projects() {
           <div>
             <p className="eyebrow mb-3">Projects</p>
             <h2 id="work-heading" className="sr-only">
-              Selected work
+              Latest Projects
             </h2>
             <SplitHeadline
-              text="Selected work"
+              text="Latest Projects"
               as="p"
               className="display text-[clamp(2.4rem,6vw,4.5rem)]"
               scrub
@@ -108,7 +108,11 @@ function ProjectRow({
   return (
     <li>
       <Reveal delay={index * 0.05} y={36}>
-        <ProjectShell href={"href" in project ? project.href : undefined} onMove={onMove} onLeave={onLeave}>
+        <ProjectShell
+          href={"href" in project ? project.href : undefined}
+          onMove={onMove}
+          onLeave={onLeave}
+        >
           {body}
         </ProjectShell>
       </Reveal>

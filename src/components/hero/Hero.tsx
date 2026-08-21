@@ -70,7 +70,11 @@ export function Hero() {
           </p>
 
           <h1 className="display mb-4 text-[clamp(3.4rem,11vw,8.5rem)] text-ink">
-            <SplitHeadline text={siteConfig.name} as="span" className="display" />
+            <SplitHeadline
+              text={siteConfig.name}
+              as="span"
+              className="display"
+            />
           </h1>
 
           <p
@@ -81,7 +85,11 @@ export function Hero() {
             {siteConfig.tagline}
           </p>
 
-          <div data-hero-fade className="flex flex-wrap gap-3" style={{ opacity: 0 }}>
+          <div
+            data-hero-fade
+            className="flex flex-wrap gap-3"
+            style={{ opacity: 0 }}
+          >
             <MagneticButton href="#work">View work</MagneticButton>
             <MagneticButton href="#contact" className="magnetic--ghost">
               Let&apos;s talk
@@ -99,7 +107,6 @@ export function Hero() {
             TypeScript products — web apps, landing pages, and Telegram mini
             apps.
           </p>
-          <p className="mt-4 font-medium text-ink-soft">{siteConfig.location}</p>
         </aside>
       </div>
     </section>

@@ -19,7 +19,7 @@ export function Experience() {
               Where I&apos;ve worked
             </h2>
             <SplitHeadline
-              text="Where I've worked"
+              text="Work Experience"
               as="p"
               className="display text-[clamp(2.4rem,6vw,4.5rem)]"
               scrub
@@ -41,7 +41,9 @@ export function Experience() {
                       <h3 className="display text-2xl md:text-3xl">
                         {job.company}
                       </h3>
-                      <p className="mt-1 font-medium text-ink-soft">{job.role}</p>
+                      <p className="mt-1 font-medium text-ink-soft">
+                        {job.role}
+                      </p>
                     </div>
                     <div className="text-sm text-muted md:text-right">
                       <p>{job.period}</p>

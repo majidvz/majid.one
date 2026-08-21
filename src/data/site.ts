@@ -6,13 +6,12 @@ export const siteConfig = {
   tagline:
     "I build scalable, responsive, and user-focused applications people use every day.",
   description:
-    "Front-end developer with 3+ years of experience in ReactJS, Next.js, and TypeScript. Building high-performance, maintainable interfaces for web and Telegram mini apps.",
+    "Front-end developer with 3+ years of experience building and shipping React, Next.js, and TypeScript products — from web applications and landing pages to Telegram Mini Apps.",
   url: "https://majid.one",
   source: "https://github.com/majidvz/majid.one",
   email: "themajidv@gmail.com",
   phone: "+98 911 674 2083",
   phoneHref: "tel:+989116742083",
-  location: "Tehran, Pasdaran",
   ogImage: "/og.png",
   twitter: "@MajidTheGeek",
   socials: [

@@ -15,10 +15,10 @@ export function Contact() {
       <div className="container relative z-10">
         <p className="eyebrow mb-4">Have a project in mind?</p>
         <h2 id="contact-heading" className="sr-only">
-          Let&apos;s build something people use
+          Let’s build something great together.
         </h2>
         <SplitHeadline
-          text="Let's build something people use"
+          text="Let’s build something great together."
           as="p"
           className="display mb-6 max-w-4xl text-[clamp(2.2rem,7vw,5rem)]"
           scrub
@@ -36,7 +36,10 @@ export function Contact() {
             <MagneticButton href={`mailto:${siteConfig.email}`}>
               {siteConfig.email}
             </MagneticButton>
-            <MagneticButton href={siteConfig.phoneHref} className="magnetic--ghost">
+            <MagneticButton
+              href={siteConfig.phoneHref}
+              className="magnetic--ghost"
+            >
               {siteConfig.phone}
             </MagneticButton>
             <MagneticButton

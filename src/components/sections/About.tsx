@@ -29,10 +29,10 @@ export function About() {
         <div>
           <p className="eyebrow mb-3">About</p>
           <h2 id="about-heading" className="sr-only">
-            Behind the work
+            About me
           </h2>
           <SplitHeadline
-            text="Behind the work"
+            text="About me"
             as="p"
             className="display mb-8 text-[clamp(2.4rem,6vw,4.5rem)]"
             scrub
@@ -55,7 +55,9 @@ export function About() {
               </p>
               <p>
                 <span className="eyebrow mr-3">{achievement.year}</span>
-                <span className="font-medium text-ink">{achievement.title}</span>
+                <span className="font-medium text-ink">
+                  {achievement.title}
+                </span>
                 <span className="text-muted"> · {achievement.org}</span>
               </p>
             </div>
