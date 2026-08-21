@@ -10,7 +10,6 @@ import { Expertise } from "@/components/sections/Expertise";
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
 import { CustomCursor } from "@/components/ui/CustomCursor";
-import { SourceButton } from "@/components/ui/SourceButton";
 import { registerGsap, ScrollTrigger } from "@/lib/gsap";
 
 registerGsap();
@@ -29,7 +28,6 @@ export function HomePage() {
   return (
     <>
       <CustomCursor />
-      <SourceButton />
       <Header />
       <main>
         <Hero />
