@@ -6,7 +6,7 @@ export const siteConfig = {
   tagline:
     "I build scalable, responsive, and user-focused applications people use every day.",
   description:
-    "Front-end developer with 3+ years of experience building and shipping React, Next.js, and TypeScript products — from web applications and landing pages to Telegram Mini Apps.",
+    "Front-end developer with 5+ years of experience building scalable, responsive React, Next.js, and TypeScript products — from web applications and landing pages to Telegram Mini Apps and React Native.",
   url: "https://majid.one",
   source: "https://github.com/majidvz/majid.one",
   email: "themajidv@gmail.com",
@@ -33,13 +33,13 @@ export const siteConfig = {
 
 export const about = {
   intro:
-    "I am a Front-end Developer with 3+ years of experience building scalable, responsive, and user-focused applications.",
+    "I am a Front-end Developer with 5+ years of experience building scalable, responsive, and user-focused applications.",
   focus:
     "My expertise lies in ReactJS, Next.js, TypeScript, and modern JavaScript frameworks, where I focus on delivering high-performance, maintainable code and intuitive user experiences.",
   extra:
-    "I work across web products and Telegram mini apps — landing pages, dashboards, and mobile-first interfaces — with clean architecture and consistent UI systems.",
+    "I work across web products, Telegram mini apps, and React Native — landing pages, dashboards, and high-performance mobile interfaces — with clean architecture and consistent UI systems.",
   stats: [
-    { label: "Experience", value: "3+ years" },
+    { label: "Experience", value: "5+ years" },
     { label: "Stack", value: "React / Next" },
     { label: "Based", value: "Tehran" },
   ],
@@ -102,10 +102,10 @@ export const experience = [
   {
     role: "React Developer",
     company: "Ariomex",
-    period: "Nov 2025 — Present",
+    period: "Nov 2025 — Aug 2026",
     place: "Onsite · Tehran, Iran",
     summary:
-      "React Native and TypeScript developer focused on high-performance mobile applications in the cryptocurrency exchange industry. I ship features, simplify architecture, and remove performance bottlenecks.",
+      "React Native and TypeScript developer focused on high-performance mobile applications in the cryptocurrency exchange industry. I shipped features, simplified architecture, and removed performance bottlenecks.",
     highlights: [
       "Developed and maintained scalable React Native apps with TypeScript",
       "Reduced UI lag and improved memory use and stability",
@@ -114,12 +114,12 @@ export const experience = [
     ],
   },
   {
-    role: "Front-End Developer",
+    role: "React Developer",
     company: "4AM Global",
-    period: "Sep 2024 — Aug 2025",
+    period: "Nov 2024 — Nov 2025",
     place: "Remote · London, United Kingdom",
     summary:
-      "Built and improved user-facing features across web apps and mini-app platforms. Worked with design, backend, and marketing to ship responsive, high-converting interfaces.",
+      "Developed and improved user-facing features across web applications and Telegram Mini Apps. Collaborated with design, backend, and marketing to ship responsive, high-converting interfaces.",
     highlights: [
       "React.js and TypeScript features for web and Telegram Mini Apps",
       "Interactive dashboards and data-driven UI components",
@@ -128,9 +128,9 @@ export const experience = [
     ],
   },
   {
-    role: "Front-End Developer",
+    role: "React Developer",
     company: "Ampada GmbH",
-    period: "Jul 2023 — Jul 2024",
+    period: "Nov 2023 — Nov 2024",
     place: "Remote · Cologne, Germany",
     summary:
       "Part of the product team implementing user-facing features with React.js and Next.js. Delivered responsive UI, API integrations, and stronger component quality through reviews and agile rituals.",
@@ -139,6 +139,20 @@ export const experience = [
       "Mobile-first interfaces with Tailwind CSS and Material UI",
       "REST APIs, React Query, and Context API for data and state",
       "Code reviews, documentation, and Next.js SSR/SSG patterns",
+    ],
+  },
+  {
+    role: "Front-End Developer",
+    company: "Tad Group",
+    period: "May 2021 — Nov 2023",
+    place: "Onsite · Sari, Iran",
+    summary:
+      "Started as a junior frontend developer and grew into independently delivering complete features and modules. Built production React, Next.js, and TypeScript applications with designers, backend developers, and the product team.",
+    highlights: [
+      "Production web apps with React.js, Next.js, and TypeScript",
+      "Reusable UI from Figma, with Tailwind CSS and Material UI",
+      "REST APIs, React Query, Context API, and JWT authentication",
+      "Grew from individual components to owning full application modules",
     ],
   },
 ] as const;

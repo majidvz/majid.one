@@ -103,9 +103,9 @@ export function Hero() {
           style={{ opacity: 0 }}
         >
           <p>
-            Front-end developer with 3+ years shipping React, Next.js, and
-            TypeScript products — web apps, landing pages, and Telegram mini
-            apps.
+            Front-end developer with 5+ years shipping React, Next.js, and
+            TypeScript products — web apps, landing pages, Telegram mini
+            apps, and React Native.
           </p>
         </aside>
       </div>

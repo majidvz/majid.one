@@ -26,8 +26,8 @@ export function Experience() {
             />
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-muted md:text-base">
-            Product teams in Tehran, London, and Cologne — web, mini apps, and
-            mobile.
+            Product teams in Tehran, Sari, London, and Cologne — web, mini apps,
+            and mobile.
           </p>
         </div>
 
