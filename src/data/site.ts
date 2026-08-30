@@ -13,13 +13,15 @@ export const siteConfig = {
   phone: "+98 911 674 2083",
   phoneHref: "tel:+989116742083",
   ogImage: "/og.png",
-  twitter: "@MajidTheGeek",
+  twitter: "@MajidVZ",
+  cv: "/Majid_Valizadeh_CV.pdf",
+  cvFileName: "Majid_Valizadeh_CV.pdf",
   socials: [
     { label: "LinkedIn", href: "https://linkedin.com/in/majidvz" },
     { label: "GitHub", href: "https://github.com/majidvz" },
     { label: "CodePen", href: "https://codepen.io/majidvz" },
     { label: "Telegram", href: "https://t.me/majidvz" },
-    { label: "X", href: "https://x.com/MajidTheGeek" },
+    { label: "X", href: "https://x.com/MajidVZ" },
     { label: "Instagram", href: "https://instagram.com/majidvz" },
   ],
   nav: [

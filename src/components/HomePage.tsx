@@ -9,7 +9,7 @@ import { Experience } from "@/components/sections/Experience";
 import { Expertise } from "@/components/sections/Expertise";
 import { About } from "@/components/sections/About";
 import { Contact } from "@/components/sections/Contact";
-import { CustomCursor } from "@/components/ui/CustomCursor";
+import { CvDownloadButton } from "@/components/ui/CvDownloadButton";
 import { registerGsap, ScrollTrigger } from "@/lib/gsap";
 
 registerGsap();
@@ -27,7 +27,6 @@ export function HomePage() {
 
   return (
     <>
-      <CustomCursor />
       <Header />
       <main>
         <Hero />
@@ -38,6 +37,7 @@ export function HomePage() {
         <Contact />
       </main>
       <Footer />
+      <CvDownloadButton />
     </>
   );
 }

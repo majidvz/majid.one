@@ -1,18 +1,13 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import { siteConfig } from "@/data/site";
 import { SplitHeadline } from "@/components/ui/SplitHeadline";
 import { MagneticButton } from "@/components/ui/MagneticButton";
+import { HeroCraft } from "@/components/hero/HeroCraft";
 import { gsap, useGSAP, registerGsap } from "@/lib/gsap";
 import { useRef } from "react";
 
 registerGsap();
-
-const HeroScene = dynamic(
-  () => import("@/components/hero/HeroScene").then((m) => m.HeroScene),
-  { ssr: false },
-);
 
 export function Hero() {
   const root = useRef<HTMLElement>(null);
@@ -31,21 +26,10 @@ export function Hero() {
           y: 0,
           duration: 1,
           stagger: 0.12,
-          delay: 0.55,
+          delay: 0.35,
           ease: "power3.out",
         },
       );
-
-      gsap.to(el.querySelector("[data-hero-scene]"), {
-        yPercent: 18,
-        ease: "none",
-        scrollTrigger: {
-          trigger: el,
-          start: "top top",
-          end: "bottom top",
-          scrub: true,
-        },
-      });
     },
     { scope: root },
   );
@@ -54,16 +38,9 @@ export function Hero() {
     <section
       ref={root}
       id="top"
-      className="noise-panel relative flex min-h-[100svh] items-end overflow-hidden pb-16 pt-28 md:items-center md:pb-24 md:pt-24"
+      className="noise-panel relative flex items-start pb-14 pt-24 lg:min-h-svh lg:items-center lg:pb-24 lg:pt-24"
     >
-      <div
-        data-hero-scene
-        className="pointer-events-none absolute inset-y-0 right-[-8%] top-[8%] h-[70%] w-[90%] opacity-90 md:right-[-4%] md:top-[5%] md:h-[88%] md:w-[55%]"
-      >
-        <HeroScene />
-      </div>
-
-      <div className="container relative z-10 grid gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:items-end">
+      <div className="container relative z-10 grid items-center gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12">
         <div className="max-w-3xl">
           <p data-hero-fade className="eyebrow mb-6" style={{ opacity: 0 }}>
             {siteConfig.stackLine}
@@ -97,17 +74,9 @@ export function Hero() {
           </div>
         </div>
 
-        <aside
-          data-hero-fade
-          className="hidden max-w-sm justify-self-end border-l border-line pl-6 text-sm leading-relaxed text-muted md:block"
-          style={{ opacity: 0 }}
-        >
-          <p>
-            Front-end developer with 5+ years shipping React, Next.js, and
-            TypeScript products — web apps, landing pages, Telegram mini
-            apps, and React Native.
-          </p>
-        </aside>
+        <div data-hero-fade style={{ opacity: 0 }}>
+          <HeroCraft />
+        </div>
       </div>
     </section>
   );

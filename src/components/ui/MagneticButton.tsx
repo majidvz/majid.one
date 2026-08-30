@@ -12,6 +12,8 @@ type Props = {
   href?: string;
   onClick?: () => void;
   external?: boolean;
+  download?: string;
+  "aria-label"?: string;
 };
 
 export function MagneticButton({
@@ -20,6 +22,8 @@ export function MagneticButton({
   href,
   onClick,
   external,
+  download,
+  "aria-label": ariaLabel,
 }: Props) {
   const ref = useRef<HTMLAnchorElement | HTMLButtonElement>(null);
 
@@ -53,11 +57,13 @@ export function MagneticButton({
         ref={ref as React.RefObject<HTMLAnchorElement>}
         href={href}
         className={classes}
+        aria-label={ariaLabel}
         onMouseMove={onMove}
         onMouseLeave={onLeave}
         {...(external
           ? { target: "_blank", rel: "noopener noreferrer" }
           : undefined)}
+        {...(download ? { download } : undefined)}
       >
         {children}
       </a>
@@ -69,6 +75,7 @@ export function MagneticButton({
       ref={ref as React.RefObject<HTMLButtonElement>}
       type="button"
       className={classes}
+      aria-label={ariaLabel}
       onMouseMove={onMove}
       onMouseLeave={onLeave}
       onClick={onClick}
